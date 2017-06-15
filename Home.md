@@ -16,5 +16,8 @@
 
 이 웹페이지중 문자중계관련 데이터를 받을 예정입니다.
 
+> 다음 스포츠 야구 문자중계: http://sports.media.daum.net/sports/gamecenter/71052301/cast
+> robot.txt: http://www.robotstxt.org/
+
 ### 데이터 받는 과정
 ​`Daum Sprots Sites` --> `AWS-python` --> `AWS-MariaDB` --> `My Computer DB`
