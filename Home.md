@@ -8,7 +8,7 @@
 * 타율, 상대투수, 체중, 키, 타순 등(향후 추가)
 
 ## 3. 데이터 받기
-저희는 [다음 야구중계](http://sports.media.daum.net/sports/gamecenter/71052301/cast)에서 데이터를 크롤링할 예정입니다. 
+저희는 [다음 야구중계](http://score.sports.media.daum.net/schedule/baseball/kbo/main.daum)에서 데이터를 크롤링할 예정입니다. 
 크롤링을 할 수 있는지 여부는 **로봇의 검색결과 수집**에 대한 **다음Daum**의 정책이 명시 되지 않았기 때문에 [robot.txt](http://www.robotstxt.org/)에 규약을 찾아서 로봇으로 접근 가능한지 확인을 하였습니다.
 
     User-agent: *
@@ -17,7 +17,7 @@
 
 이 웹페이지중 문자중계관련 데이터를 받을 예정입니다. 
 
-> 다음 스포츠 야구 문자중계: http://sports.media.daum.net/sports/gamecenter/71052301/cast
+> 다음 스포츠 야구 문자중계: http://score.sports.media.daum.net/schedule/baseball/kbo/main.daum
 > robot.txt: http://www.robotstxt.org/
 
 ### 데이터 받는 과정
