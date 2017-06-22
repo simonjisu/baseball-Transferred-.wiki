@@ -34,3 +34,11 @@
 Daum에서 제공하는 API가 없기 때문에, [파싱](https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%AC%B8_%EB%B6%84%EC%84%9D)을 어떻게 해야 할지 고민하던 도중, 다음스포츠 야구 [일정/결과](http://score.sports.media.daum.net/schedule/baseball/kbo/main.daum) 페이지에서 과거 날짜를 클릭 했을 때, 요청되는 url에서 나오는 json 데이터를 확보 할 수 있어서, python urilib패키지를 활용하여 데이터를 수집하기로 했습니다.
 
 #### 170620
+ORM 패키지를 활용하여 쉽게 데이터 테이블을 작성하려고 했습니다.(수정필요)
+
+그 이유는 파이썬 문법으로 쉽게 작성?하려고 했기 때문입니다.
+
+파이썬 [sqlalchemy](https://www.sqlalchemy.org/)패키지 활용 법을 [documentation](http://docs.sqlalchemy.org/en/latest/orm/tutorial.html)을 찾아가면서 예제 중심으로 실습을 진행하여, 어떤 구조로 돌아가는지 공부했습니다.
+
+#### 170622
+데이터 베이스 모델링 정규화, 
