@@ -32,3 +32,5 @@
 ### 3.1.1 데이터 받는 과정중에 생긴 문제점들
 #### 170616
 Daum에서 제공하는 API가 없기 때문에, [파싱](https://ko.wikipedia.org/wiki/%EA%B5%AC%EB%AC%B8_%EB%B6%84%EC%84%9D)을 어떻게 해야 할지 고민하던 도중, 다음스포츠 야구 [일정/결과](http://score.sports.media.daum.net/schedule/baseball/kbo/main.daum) 페이지에서 과거 날짜를 클릭 했을 때, 요청되는 url에서 나오는 json 데이터를 확보 할 수 있어서, python urilib패키지를 활용하여 데이터를 수집하기로 했습니다.
+
+#### 170620
