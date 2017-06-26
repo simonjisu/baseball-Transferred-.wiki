@@ -27,4 +27,8 @@
 
 ``\password **username**``: postgresql password 바꾸기
 
-``update pg_database set encoding = pg_char_to_encoding('UTF8') where datname = 'baseball';``: 인코딩 방식 바꾸기
+``update pg_database set encoding = pg_char_to_encoding('UTF8') where datname = 'baseball';``: 인코딩 방식 UTF-8로 바꾸기
+
+# DB설계
+
+[baseball_DB_table]https://github.com/wiki_images/baseball_DB_table.png
