@@ -30,5 +30,4 @@
 ``update pg_database set encoding = pg_char_to_encoding('UTF8') where datname = 'baseball';``: 인코딩 방식 UTF-8로 바꾸기
 
 # DB설계
-
-[[https://github.com/simonjisu/baseball/wiki_images/baseball_DB_table.png]]
+![](https://github.com/simonjisu/baseball/wiki_images/baseball_DB_table.png)
