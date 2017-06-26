@@ -24,3 +24,7 @@
 ``\dt``: DB안에 테이블 보기
 
 ``SELECT * FROM table``: table 내용 다보기
+
+``\password **username**``: postgresql password 바꾸기
+
+``update pg_database set encoding = pg_char_to_encoding('UTF8') where datname = 'baseball';``: 인코딩 방식 바꾸기
