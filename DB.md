@@ -31,4 +31,4 @@
 
 # DB설계
 
-![baseball_DB_table](baseball/wiki_images/baseball_DB_table.png)
+[[https://github.com/simonjisu/baseball/wiki_images/baseball_DB_table.png]]
